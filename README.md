@@ -19,10 +19,6 @@ Press `t` in game to open the console.
 
 Settings changed by command reset on recompile or game restart.
 
-## Notes
-
-Forager is compiled with YYC, so the swing logic itself can't be read. `atkCd` was picked from the variable names in the game binary as the most likely swing cooldown. If clicking faster doesn't help, turn on `/msdebug`, click a rock a few times, and check which values change between clicks.
-
 ## Install
 
 This folder is the mod. Put it at `%LOCALAPPDATA%\Forager\mods\SwiftSwings\`, then in Forager's main menu open the modding menu, switch the mod from **OFF** to **ON**, and press **COMPILE**. If it does nothing, check `%LOCALAPPDATA%\Forager\error.log`.
